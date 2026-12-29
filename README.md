@@ -5,7 +5,7 @@
 Your 2026 federal tax return, filled in by the AI you already use: ChatGPT, Claude, Claude Code, Cursor, Codex, Kazi or any MCP client. Your assistant types in what's on your W-2s and 1099s; the IRS's own instructions work out every line it computes. Each number links to the IRS wording it came from, and you see each page before you sign.
 
 - **Every computed line from the IRS.** Form 1040 with Schedules 1, 1-A, 2, 3, 8812 and EIC, and the worksheets they point to. A computed line follows the IRS's instructions, worksheets and tables, each with its IRS source.
-- **Your AI enters inputs only.** One field at a time, after reading every IRS rule for that field. A value for a computed line is refused.
+- **Your AI enters inputs only.** Each field after reading every IRS rule for it. A value for a computed line is refused.
 - **We never see your identity.** No Social Security number, name, address or bank details reach the server. Your assistant fills them into the downloaded PDF on your device.
 - **The IRS's own PDFs.** The return comes out as the IRS's fillable forms, filled and read back to check every field.
 - **Not tax advice.** Judgment calls come back as questions for you, quoted from the IRS.
@@ -47,7 +47,8 @@ Listing the tools needs no sign-in; working on a return signs you in with a Kazi
 | `page.get` | One page: every field with its line, printed label, whether it is yours to fill or computed, and its value. |
 | `page.rules` | Every IRS rule for a page, grouped by field. |
 | `field.rules` | One field's rules, each with the IRS passage it comes from. |
-| `field.set` | Enters one input field, with the rules considered for it. The only way to enter data. |
+| `field.set` | Enters one input field, with the rules considered for it. |
+| `field.batch` | Enters several input fields at once, each as `field.set` would; all or nothing. |
 | `field.formula` | How a computed line is worked out, next to the IRS sentences it was read from. |
 | `page.draft` | The page so far: values entered and computed, inputs still owed, failed checks. |
 | `page.render` | The page drawn over the printed IRS form, each computed value linked to its formula. |
