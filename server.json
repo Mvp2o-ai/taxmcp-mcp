@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.taxmcp/taxmcp",
+  "title": "Tax AI MCP",
+  "description": "Your 2026 federal tax return filled in by your AI, every computed line from the IRS. Hosted; OAuth.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/Mvp2o-ai/taxmcp-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://taxmcp.ai",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.taxmcp.ai/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://taxmcp.ai/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ]
+}
